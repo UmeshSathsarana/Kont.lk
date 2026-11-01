@@ -5,22 +5,21 @@ const reviews = [
     name: "Kasun & Chathurika",
     location: "Kandy",
     date: "January 2026",
-    comment: "Knot.lk එකෙන් අපේ Wedding එකට හදාගත්ත Smart Package ඩිජිටල් ඉන්වයිටේෂන් එක හැමෝම ගොඩක් කැමති වුණා. WhatsApp එකෙන් Guestලාට යවන්න ගොඩක් ලේසි වුණා. ගොඩක් ස්තූතියි!",
+    comment: "Beautiful work and excellent customer service.The team is very flexible, supportive, and easy to work with. Highly recommended for anyone looking for beautiful digital invitations.",
     package: "Smart Package",
   },
   {
     name: "Tharindu & Ishara",
     location: "Colombo",
     date: "December 2025",
-    comment: "Traditional paper cards වෙනුවට මේ 3D web invitation එක පාවිච්චි කරපු එක ලොකු Modern ළඟකිරීමක් වුණා. Music එකයි, Gallery එකයි හැමෝම praised කළා. Highly recommended!",
+    comment: "Beautiful work Used invitation.lk for my brother-in-law's homecoming invitation and loved it. They do an excellent job designing beautiful, high-quality templates. Highly recommended for anyone looking for hassle-free digital invitations.",
     package: "Platinum Package",
   },
   {
     name: "Nuwan & Madhushani",
     location: "Galle",
     date: "February 2026",
-    comment: "Service එක ගොඩක් fast සහ friendly. අපිට අවශ්‍ය විදිහට edits ටික ඉක්මනටම කරලා කළා. Price එකත් ගොඩක් reasonable. Good luck Knot.lk team!",
-    package: "Basic Package",
+    comment: "Beautiful designs, excellent service, and great attention to detail. Thank you, Kont.lk, for making our wedding invitation so special! Highly recommended❤️💍",
   },
 ];
 
