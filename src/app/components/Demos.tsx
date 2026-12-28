@@ -3,6 +3,7 @@ import { ArrowUpRight } from "lucide-react";
 const demos = [
   { label: "Sample 01", title: "Standard Live Preview", description: "Explore our standard interactive invitation layout with countdown and gallery.", href: "https://wedding-invitation-online-eight.vercel.app" },
   { label: "Sample 02", title: "Advanced Dynamic Preview", description: "Test our guest link generator technology and personalized greeting layout.", href: "https://sampletest-theta.vercel.app/" },
+  { label: "Sample 03", title: "Customizable Layout Preview", description: "See our flexible design options and real-time customization capabilities.", href: "https://weidng-invition.vercel.app/" }
 ];
 
 export default function Demos() {

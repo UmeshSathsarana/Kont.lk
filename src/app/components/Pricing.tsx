@@ -3,7 +3,7 @@ import { Check, ArrowUpRight } from "lucide-react";
 const WHATSAPP = "94781210939";
 const packages = [
   {
-    name: "Basic Package", oldPrice: "LKR 5,000/=", price: "LKR 3,900/=", tagline: "Standard Invitation",
+    name: "Basic Package", oldPrice: "LKR 5,000/=", price: "LKR 2,900/=", tagline: "Standard Invitation",
     features: ["Clean & Elegant Single-Page Web Invitation", "Standard Welcome Screen", "Event Details & Live Countdown", "Google Maps Navigation Button", "Pre-shoot Photo Gallery (Up to 6 Photos)", "Up to 04 Free Edits before going live"],
     message: "Basic Package",
   },
